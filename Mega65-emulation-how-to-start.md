@@ -13,7 +13,32 @@ Executable names for Xemu/mega65:
 * `build/bin/xmega65.native` on Linux (relative to the project root) if you compiled Xemu yourself
 * `build/bin/xmega65.win32` (or .win64) if you build for Windows but on Linux (relative to the project root). In this case you can rename that file to `.exe` file, and move it to the Windows filesystem, altogether with the `SDL2.dll` file, which is needed
 
+# Apple MacOS start problems
+
+If message *macOS cannot verify that this app is free from
+Malware* pops up you may want control-click to start it:
+
+1. Open Finder on your Mac.
+2. Point your mouse to Xemu's app icon.
+3. Control-click it to open the shortcut menu.
+4. Now click "Open" to run Xemu. By doing it this way no
+   warning will be shown.
+
+# Keyboard
+
+You might want to divert to the following section of this wiki to get some tipps on
+[the general and keyboard usage](https://github.com/lgblgblgb/xemu/wiki/General-usage)
+
 # Learn where your preference directory is
+
+## As a normal user
+
+You need to go to Xemu's settings folder in order to remap your keyboard and to backup
+your SD Card emulation image file. Use the right-click menu as follows:
+
+![Browse config folder](https://user-images.githubusercontent.com/67829169/198275308-460c3832-95c5-408b-abff-d4f5580797a1.png)
+
+## On a technical level
 
 On windows, start xemu/mega65 with syscon enabled to remain open, so you must use the `-syscon` command line switch. So you probably need to run xemu from console. On Linux, open a terminal, and start xemu/mega65. On Linux, you already have a terminal functioning as console too, so you don't need the `-syscon` parameter. You can see a line something like this:
 
@@ -22,6 +47,16 @@ On windows, start xemu/mega65 with syscon enabled to remain open, so you must us
 The exact path given is heavily system/OS/version dependent (created by the SDL2 library), that's why you should find yourself, for your system.
 
 This directory holds/will hold various files needed for the emulation, that's why it's important to know where it is. Generally speaking, you may not need this in the future if all the preparation works are done already.
+
+If you already uninstalled Xemu or want to do it by hand.
+
+* On **Windows** goto File Explorer and copy the following into the address
+  <br />bar:
+  `%appdata%\xemu-lgb\mega65`
+* On **Linux** look into:<br />
+  `~/.xemu-lgb/`
+* On **Macintosh**:<br />
+  `~/Library/Application\ Support\xemu-lgb/mega65/`
 
 # Create the SD-card image
 
