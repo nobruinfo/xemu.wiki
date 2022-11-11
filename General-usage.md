@@ -22,7 +22,12 @@ Emulators has **positional** keyboard emulation (rather than symbolic). Though, 
  * `0`: fire (note: `right CTRL` is also this for easier usage)
  * If an emulator implements two joystick ports (ie: C65, M65), you can use `Enter` on the numeric keypad to switch between the ports, it's valid selection for both of USB joystick and numeric keypad joystick emulation
 
-## Layout
+## Mega 65
+
+When using Xemu for the emulation of a Mega 65 the following examples might help
+you using the positional mapping and customising it if needed.
+
+### Layout
 
 When using a real Mega 65 a keyboard layout related to the old Commodore machines
 is encountered. How can this be adapted to a PC/Mac ? It's not that hard. Most of
@@ -56,7 +61,7 @@ modifier keys. The upper symbol shows what you get in conjunction with the [SHIF
 Xemu lets you have two joysticks (one at a time) on the numeric keypad. [Enter] over
 there is used to toggle ports 1, 2 and to off when pressed repeatedly.
 
-## Remapping
+### Remapping
 
 Please be aware the emulator on default catches [F9][F10][F11] as shortcuts of its own
 functions. See this explained
